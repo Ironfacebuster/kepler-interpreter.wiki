@@ -20,9 +20,9 @@ A signed 32 bit integer value. This type cannot have any decimal places.
 
 ### Unsigned Integer
 An unsigned 32 bit integer value. This type cannot have any decimal places, and cannot be negative.
-###### Min value: `0`
-###### Max value: `4294967295`
-###### Default value: `0`
+###### Min value: `u0`
+###### Max value: `u4294967295`
+###### Default value: `u0`
 ###### Kepler Name: `uInt`
 
 ### Float
