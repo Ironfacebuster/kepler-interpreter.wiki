@@ -1,4 +1,3 @@
-## Static Values
 Some values that may be useful to you can be found as "static" variables.
 - `E` -> `(Float)` 2.7182818284590451 
 - `PI` -> `(Float)` 3.141592653589793
