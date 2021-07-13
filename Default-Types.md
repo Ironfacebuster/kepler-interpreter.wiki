@@ -26,7 +26,7 @@ An unsigned 32 bit integer value. This type cannot have any decimal places, and 
 ###### Kepler Name: `uInt`
 
 ### Float
-A signed 64 bit floating point value. This type can have decimal places.
+A double precision 64 bit number. Really more of a "double" than a "float". This type can have decimal places.
 ###### Default value: `0`
 ###### Kepler Name: `Float`
 
