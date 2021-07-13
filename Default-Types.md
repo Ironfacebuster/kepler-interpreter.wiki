@@ -1,4 +1,3 @@
-## Default Types
 Type assignment is done automatically based on context, but can be done manually as well.
 
 For example: `int_1 is 1` will set `int_1`'s type to `Int`, and value to `1`.
