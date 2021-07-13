@@ -10,6 +10,7 @@ The following is a list of the current types:
 - [Float](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#float)
 - [String](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#string)
 - [Boolean](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#boolean)
+- [NaN](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#nan)
 
 ### Integer
 A signed 32 bit integer value. This type cannot have any decimal places.
@@ -39,3 +40,7 @@ A string of characters.
 A binary value, either `True` or `False`
 ###### Default value: `False`
 ###### Kepler Name: `Boolean`
+
+### NaN
+A type that represents something that isn't a number.
+###### Kepler Name: `NaN`
