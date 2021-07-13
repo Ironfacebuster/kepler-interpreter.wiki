@@ -27,7 +27,7 @@ An unsigned 32 bit integer value. This type cannot have any decimal places, and 
 
 ### Float
 A double precision 64 bit number. Really more of a "double" than a "float". This type can have decimal places.
-###### Default value: `0`
+###### Default value: `0.0`
 ###### Kepler Name: `Float`
 
 ### String
