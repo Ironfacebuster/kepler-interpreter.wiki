@@ -1,5 +1,11 @@
 ## Default Types
-Kepler has a few built in types:
+Type assignment is done automatically based on context, but can be done manually as well.
+
+For example: `int_1 is 1` will set `int_1`'s type to `Int`, and value to `1`.
+
+However, `int_1 is Int` will set `int_1`'s type to `Int`, but assign a default value of `0`.
+
+The following is a list of the current types:
 - [Integer](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#integer)
 - [Unsigned Integer](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#unsigned-integer)
 - [Float](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types#float)
