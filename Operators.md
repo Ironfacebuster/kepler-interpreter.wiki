@@ -2,8 +2,8 @@
 Depending on the context, operators can do different things.
 
 Assignment Operators:
-- [is](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#is)
-- [and](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#and)
+- [is](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#assignment-is)
+- [and](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#assignment-and)
 
 Math Operators:
 - [+](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-add)
