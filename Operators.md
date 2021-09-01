@@ -78,7 +78,7 @@ Checks if the left side is greater than the right side.
 Checks if the left side is less than the right side.
 > Example Usage: `print 5 < 4`
 
-> Expected Output: `FALSE`
+> Expected Output: `False`
 
 ### Equality GREATER THAN OR EQUAL
 Checks if the left side is greater or equal to the right side.
@@ -90,4 +90,4 @@ Checks if the left side is greater or equal to the right side.
 Checks if the left side is less than or equal to the right side.
 > Example Usage: `print 5 <= 4`
 
-> Expected Output: `FALSE`
+> Expected Output: `False`
