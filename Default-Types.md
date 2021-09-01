@@ -14,33 +14,42 @@ The following is a list of the current types:
 
 ### Integer
 A signed 32 bit integer value. This type cannot have any decimal places.
-###### Min value: `-2147483648`
-###### Max value: `2147483647`
-###### Default value: `0`
-###### Kepler Name: `Int`
+> Min value: `-2147483648`
+
+> Max value: `2147483647`
+
+> Default value: `0`
+
+> Kepler Name: `Int`
 
 ### Unsigned Integer
 An unsigned 32 bit integer value. This type cannot have any decimal places, and cannot be negative.
-###### Min value: `u0`
-###### Max value: `u4294967295`
-###### Default value: `u0`
-###### Kepler Name: `uInt`
+> Min value: `u0`
+
+> Max value: `u4294967295`
+
+> Default value: `u0`
+
+> Kepler Name: `uInt`
 
 ### Float
 A double precision 64 bit number. Really more of a "double" than a "float". This type can have decimal places.
-###### Default value: `0.0`
-###### Kepler Name: `Float`
+> Default value: `0.0`
+
+> Kepler Name: `Float`
 
 ### String
 A string of characters.
-###### Default value: `""`
-###### Kepler Name: `String`
+> Default value: `""`
+
+> Kepler Name: `String`
 
 ### Boolean
 A binary value, either `True` or `False`
-###### Default value: `False`
-###### Kepler Name: `Boolean`
+> Default value: `False`
+
+> Kepler Name: `Boolean`
 
 ### NaN
 A type that represents something that isn't a number.
-###### Kepler Name: `NaN`
+> Kepler Name: `NaN`
