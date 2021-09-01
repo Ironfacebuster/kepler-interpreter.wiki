@@ -1,5 +1,4 @@
-# Operator Types
-Depending on the context, operators can do different things.
+Depending on the context, operators may do different things.
 
 Assignment Operators:
 - [is](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#assignment-is)
