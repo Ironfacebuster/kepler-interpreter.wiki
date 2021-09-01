@@ -27,8 +27,9 @@ Can be used to assign a value to a variable, as well as to initialize a variable
 
 ### Assignment AND
 Can be used to continue assignment to a single variable.
-###### Example Usage: `bool_ex [is] Boolean and is True`
-###### Expected Output: **variable with assigned Boolean type, and value equal to True.**
+> Example Usage: `bool_ex [is] Boolean and is True`
+
+> Expected Output: **variable with assigned Boolean type, and value equal to True.**
 
 ### Math ADD
 Can be used to add two numbers together, or alternatively to concatenate strings together.
