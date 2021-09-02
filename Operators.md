@@ -5,18 +5,18 @@ Assignment Operators:
 - [and](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#assignment-and)
 
 Math Operators:
-- [+](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-add)
-- [-](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-subtract)
-- [*](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-multiply)
-- [/](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-divide)
-- [%](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-modulus)
+- [+ (add)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-add)
+- [- (subtract)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-subtract)
+- [* (multiply)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-multiply)
+- [/ (divide)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-divide)
+- [% (modulus)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#math-modulus)
 
 Equality Operators:
 - [equals](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-equals)
-- [>](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-greater-than)
-- [<](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-less-than)
-- [>=](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-greater-than-or-equal)
-- [<=](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-less-than-or-equal)
+- [> (greater than)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-greater-than)
+- [< (less than)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-less-than)
+- [>= (greater than or equal to)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-greater-than-or-equal)
+- [<= (less than or equal to)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-less-than-or-equal)
 
 ### Assignment IS
 Can be used to assign a value to a variable, as well as to initialize a variable.
