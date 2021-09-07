@@ -30,7 +30,7 @@ To define a variable, simply type its name! If you want, you can also assign a v
 ![Creating example variables](https://raw.githubusercontent.com/Ironfacebuster/kepler-interpreter/main/wiki/create_variable.gif)
 
 ## Defining a Function
-Before you can write your function, you have to define it within the code Header. This amounts to telling Kepler what Type your function will return, even if it doesn't return a value.
+Before you can write your function, you have to define it within the code Header. This amounts to telling Kepler what [Type](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Default-Types) your function will return, even if it doesn't return a value.
 
 ![Creating an example function](https://raw.githubusercontent.com/Ironfacebuster/kepler-interpreter/main/wiki/define_function.png)
 
