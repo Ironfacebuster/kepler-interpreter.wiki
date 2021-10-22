@@ -13,7 +13,7 @@ Math Operators:
 
 Equality Operators:
 - [equals](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-equals)
-- [== (strict equality)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#strict-equality)
+- [== (strict equality)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-strict)
 - [> (greater than)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-greater-than)
 - [< (less than)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-less-than)
 - [>= (greater than or equal to)](https://github.com/Ironfacebuster/kepler-interpreter/wiki/Operators#equality-greater-than-or-equal)
