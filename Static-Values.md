@@ -18,9 +18,6 @@ These values are accessed exactly the same way you would access a variable, beca
 
 > Default Value: .2831853071795862
 
-### 2_PI
-Pseudonym for TAU.
-
 ### $_VERSION
 The currently installed Kepler version.
 > Type: String
