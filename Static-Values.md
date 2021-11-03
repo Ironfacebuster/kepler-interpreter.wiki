@@ -16,7 +16,7 @@ These values are accessed exactly the same way you would access a variable, beca
 ### TAU
 > Type: Float
 
-> Default Value: .2831853071795862
+> Default Value: 6.2831853071795862
 
 ### $_VERSION
 The currently installed Kepler version.
